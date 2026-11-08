@@ -156,31 +156,20 @@ export default function LoadingIndicator({ variant = "packages", progress }: Pro
 
   return (
     <div className="loading-indicator">
-      {/* The branded loader, not the logo on a pulse keyframe. Its ripple
-          propagates outward from the ember cell, which is the point — motion
-          away from the origin is what blast radius means (BRANDING.md §5).
+      {/* The branded loader, not the logo on a pulse keyframe. The tree in
+          the mark's core grows out from its root node: edges draw, then the
+          children land. Motion away from the origin is what blast radius means.
           The animation is CSS inside the SVG, so it runs in an <img> with
           nothing to import, and the file freezes itself into the static mark
           under prefers-reduced-motion.
 
-          §7 restricts this to graph-shaped work over a second, which a build
-          is: 19s cold, and the phase list below is showing real progress
-          throughout. A plain spinner belongs anywhere shorter. */}
-      {/* One loader per theme, swapped in CSS. The reversed file draws its
-          neighbour cells in white for dark backgrounds; on a light canvas
-          those cells disappear and the ripple loses most of its shape. */}
+          Reserved for graph-shaped work over a second, which a build is: 19s
+          cold, and the phase list below is showing real progress throughout.
+          A plain spinner belongs anywhere shorter. */}
       <img
         src="/forgely-loader.svg"
         alt=""
-        className="loading-loader logo-light"
-        width={96}
-        height={96}
-      />
-      <img
-        src="/forgely-loader-reversed.svg"
-        alt=""
-        aria-hidden="true"
-        className="loading-loader logo-dark"
+        className="loading-loader"
         width={96}
         height={96}
       />

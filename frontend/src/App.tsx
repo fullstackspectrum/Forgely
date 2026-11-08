@@ -473,9 +473,9 @@ export default function App() {
             />
           ) : (
             <div className="empty-state">
-              {/* The mark is the displacement illustration §7 asks for — a grid
-                  with one cell knocked out of line. No invented artwork needed. */}
-              <img src="/forgely-icon.svg" alt="" className="empty-state-mark" />
+              {/* The mark doubles as the illustration: its core is a dependency
+                  tree, which is what this screen is about to draw. */}
+              <img src="/forgely-mark.svg" alt="" className="empty-state-mark" />
               <h2>Start with a repository</h2>
               <p>Forgely maps every package in it, and everything its vulnerabilities reach.</p>
               <p className="empty-state-hint">Pick a workspace and repository above.</p>
@@ -585,7 +585,7 @@ export default function App() {
             />
           ) : (
             <div className="empty-state">
-              <img src="/forgely-icon.svg" alt="" className="empty-state-mark" />
+              <img src="/forgely-mark.svg" alt="" className="empty-state-mark" />
               <h2>Start with a workspace</h2>
               <p>Forgely maps who can reach what — members, teams, services and the repositories they touch.</p>
               <p className="empty-state-hint">Pick a workspace above.</p>

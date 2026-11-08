@@ -477,12 +477,11 @@ body {
 }
 
 .left-panel-logo {
-  width: 80%;
-  /* README: the horizontal lockup has a 140px minimum width, and one grid cell
-     (25% of the mark) of clear space on all sides. The width above is a
-     percentage, so without this floor a narrower panel would silently take the
-     lockup under its legible size. */
-  min-width: 140px;
+  /* Sized by height, as the brand's Logo component is: the mark stays one size
+     whatever the panel width, and the wordmark follows. 40px puts the type at
+     about 21px, a step above the panel's headings. */
+  height: 40px;
+  width: auto;
   max-width: 100%;
   margin: 8px auto;
   height: auto;
@@ -6368,12 +6367,6 @@ td, th,
 }
 
 
-/* Theme-paired artwork: the reversed files draw in white for dark backgrounds
-   and vanish on a light one. Used by the nav lockup and the loader.
-   Light is the default so the pair works even if data-theme is somehow absent. */
-.logo-dark { display: none; }
-[data-theme="dark"] .logo-light { display: none; }
-[data-theme="dark"] .logo-dark { display: block; }
 
 
 /* Primary action. --c-action-text flips with the theme; --t-primary does not,

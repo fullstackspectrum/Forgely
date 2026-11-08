@@ -75,8 +75,7 @@ export default function FilterBar({
   return (
     <div className="left-panel">
       <div className="left-panel-header">
-        <img src="/forgely-lockup-horizontal.svg" alt="Forgely" className="left-panel-logo logo-light" />
-        <img src="/forgely-lockup-horizontal-reversed.svg" alt="" aria-hidden="true" className="left-panel-logo logo-dark" />
+        <img src="/forgely-lockup.svg" alt="Forgely" className="left-panel-logo" />
       </div>
 
       <div className="left-panel-tabs">

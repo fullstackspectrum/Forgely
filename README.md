@@ -1,13 +1,8 @@
 
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/forgely-lockup-reversed.svg">
-    <img src="assets/readme/forgely-lockup.svg" alt="Forgely" width="280">
-  </picture>
+  <img src="assets/readme/forgely-banner.svg" alt="Forgely: from artifact to blast radius." width="100%">
 </p>
-
-<p align="center"><strong>From artifact to blast radius.</strong></p>
 
 <p align="center">
   <a href="https://hub.docker.com/r/fullstackspectrum/forgely"><img src="https://img.shields.io/docker/v/fullstackspectrum/forgely?sort=semver&amp;logo=docker&amp;label=version&amp;style=flat-square&amp;labelColor=0C447C&amp;color=378ADD&amp;logoColor=white" alt="Docker image version"></a>
